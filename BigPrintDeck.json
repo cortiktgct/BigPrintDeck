@@ -1,0 +1,13 @@
+{
+	"id": "BigPrintDeck",
+	"name": "Big Print Deck",
+	"author": ["cortik"],
+	"description": "Deck skin inspired by the Big Print Deck of Windows 7 Solitaire fame",
+	"prefix": "bigprint",
+	"badge_colour": "f44d2d",
+	"dependencies": [
+		"Steamodded (>=1.0.0~ALPHA-1404b)"
+	],
+	"main_file": "BigPrintDeck.lua",
+	"version": "1.0.0"
+}
