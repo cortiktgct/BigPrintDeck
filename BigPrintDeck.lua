@@ -28,10 +28,6 @@ for i, suitname in ipairs(suits) do
 				display_ranks = {"2", "King", "Ace"},
 				atlas = atlas_lc.key,
 				pos_style = 'deck',
-				suit_icon = {
-					atlas = icon_lc.key,
-					pos = 1,
-				},
 			},
 			{
 				key = 'bigphc' .. string.lower(suitname),
@@ -40,10 +36,6 @@ for i, suitname in ipairs(suits) do
 				display_ranks = {"2", "King", "Ace"},
 				atlas = atlas_hc.key,
 				pos_style = 'deck',
-				suit_icon = {
-					atlas = icon_hc.key,
-					pos = 1,
-				},
 			},
 		},
 	}
